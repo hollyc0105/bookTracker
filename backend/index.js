@@ -9,7 +9,7 @@ app.use(json())
 const db = createConnection({
     host: "localhost",
     user: "root",
-    password: "Lucky29115",
+    password: "******",
     database: "book_tracker_db"
 })
 
